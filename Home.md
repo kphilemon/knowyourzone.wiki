@@ -1,10 +1,7 @@
-[![Build Status](https://travis-ci.com/kphilemon/knowyourzone.svg?branch=master)](https://travis-ci.com/kphilemon/knowyourzone)
-[![Coverage Status](https://coveralls.io/repos/github/kphilemon/knowyourzone/badge.svg?branch=master)](https://coveralls.io/github/kphilemon/knowyourzone?branch=master)
+![API version](https://img.shields.io/badge/version-v1.0.0-blue.svg)
 ![API status](https://img.shields.io/badge/API_status-Good-brightgreen.svg)
-[![GitHub issues](https://img.shields.io/github/issues/kphilemon/knowyourzone)](https://github.com/kphilemon/knowyourzone/issues)
-[![License](https://img.shields.io/github/license/kphilemon/knowyourzone)](https://github.com/kphilemon/knowyourzone/blob/master/LICENSE.md)
 
-Welcome to the KnowYourZone's API documentation! 
+Welcome to the KnowYourZone's API documentation!
 
 > Current latest version: `v1.0.0`
 
