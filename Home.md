@@ -8,8 +8,6 @@ Welcome to the KnowYourZone's API documentation!
 
 > Current latest version: `v1.0.0`
 
-KnowYourZone has two categories of APIs, namely **Data** and **Admin** API. 
-
 ## Table of Contents
 - [Overview]()
 - [Data API]()
