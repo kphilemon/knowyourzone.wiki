@@ -13,5 +13,5 @@ Welcome to the official KnowYourZone API documentation!
   - [Update data (COVID-19)](https://github.com/kphilemon/knowyourzone/wiki/Admin-API#update-data-covid-19)
 ---
 
-### Postman collection
-Get a copy of KnowYourZone's API collection by [importing](https://learning.postman.com/docs/getting-started/importing-and-exporting-data/#importing-data-into-postman) with the link: `https://www.getpostman.com/collections/36ced217d4ab2054ba69`
+### Postman API collection
+Get a copy of KnowYourZone's API collection by [importing](https://learning.postman.com/docs/getting-started/importing-and-exporting-data/#importing-data-into-postman) the link: `https://www.getpostman.com/collections/36ced217d4ab2054ba69`
