@@ -39,7 +39,7 @@ $ curl -i -X GET https://knowyourzone.xyz/api/data/covid19/latest
 > Date: Thu, 06 Aug 2020 07:51:15 GMT
 > X-RateLimit-Limit: 100
 > X-RateLimit-Remaining: 99
-> X-RateLimit-Reset: 1596700549
+> X-RateLimit-Reset: 1596701451
 > ...
 ```
 
@@ -55,7 +55,7 @@ If you exceed the rate limit, an error response returns:
 > Date: Thu, 06 Aug 2020 07:59:20 GMT
 > X-RateLimit-Limit: 100
 > X-RateLimit-Remaining: 0
-> X-RateLimit-Reset: 1596700549
+> X-RateLimit-Reset: 1596701451
 
 > {
 >     "message": "Rate limit exceeded"
