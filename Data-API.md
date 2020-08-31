@@ -18,7 +18,7 @@ curl -i -X GET https://knowyourzone.xyz/api/data/covid19/latest
 ```
 
 ### Example Response
-If successful, this endpoint returns a `200` with the following response body. See [here](https://github.com/kphilemon/knowyourzone/blob/master/sample-data-response.json) for a complete response example
+If successful, this endpoint returns a `200` with a response body that follows the schema below. See [here](https://github.com/kphilemon/knowyourzone/blob/master/sample-data-response.json) for a complete response example.
 ```json
 {
   "states": [
