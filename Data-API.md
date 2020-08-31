@@ -78,7 +78,7 @@ A **`state`** object encapsulates the data of a state. It contains the following
 | `total` | `integer` | The number of **total active COVID-19 cases** in the corresponding state. It is the sum of active cases in all districts, *excluding import cases*. |
 | `districts` | `array` | A list of `district` objects that describes the districts within the corresponding state. |
 
-A **`district`** object encapulates the data of a district that belongs to the parent state object. It contains the following 2 fields:
+A **`district`** object encapsulates the data of a district that belongs to the parent state object. It contains the following 2 fields:
 | Field | Type | Description |
 | ----- | ---- | ----------- |
 | `name` | `string` | The name of the district. |
