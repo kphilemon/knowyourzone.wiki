@@ -68,21 +68,17 @@ If no data is available at the moment, a `404` will be returned with the followi
 ### Response Fields
 | Field | Type | Description |
 | ----- | ---- | ----------- |
-| `states` | `array` | A list of [state](#state) objects. A normal response will have 16 state objects ([13 states + 3 federal territories](https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia#States_and_federal_territories)) in its states field. In the event of missing data, a response may have fewer state objects. |
+| `states` | `array` | A list of `state` objects. A normal response will have 16 state objects ([13 states + 3 federal territories](https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia#States_and_federal_territories)) in its states field. In the event of missing data, a response may have fewer state objects. |
 | `last_updated` | `timestamp` | The time at which the data is updated in [UTC epoch seconds](http://en.wikipedia.org/wiki/Unix_time). |
 
----
-### Data Objects
-#### `State`
-A state object encapsulates the data of a state. It contains the following 3 fields:
+A **`state`** object encapsulates the data of a state. It contains the following 3 fields:
 | Field | Type | Description |
 | ----- | ---- | ----------- |
 | `name` | `string` | The name of the state or federal territory. |
 | `total` | `integer` | The number of **total active COVID-19 cases** in the corresponding state. It is the sum of active cases in all districts, *excluding import cases*. |
-| `districts` | `array` | A list of [district](#district) objects that describes the districts within the corresponding state. |
+| `districts` | `array` | A list of `district` objects that describes the districts within the corresponding state. |
 
-#### `District`
-A district object encapulates the data of a district that belongs to the parent state object. It contains the following 2 fields:
+A **`district`** object encapulates the data of a district that belongs to the parent state object. It contains the following 2 fields:
 | Field | Type | Description |
 | ----- | ---- | ----------- |
 | `name` | `string` | The name of the district. |
