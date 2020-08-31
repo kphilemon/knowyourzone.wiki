@@ -58,6 +58,6 @@ If you exceed the rate limit, an error response returns:
 > X-RateLimit-Reset: 1596701451
 
 > {
->     "message": "Rate limit exceeded"
+>   "message": "Rate limit exceeded"
 > }
 ```
